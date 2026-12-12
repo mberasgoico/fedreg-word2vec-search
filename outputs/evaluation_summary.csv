@@ -1,0 +1,7 @@
+query,A_P@10,A_P@20,A_P@50,B_P@10,B_P@20,B_P@50
+suspicious activity report money laundering,1.0,1.0,1.0,1.0,1.0,1.0
+capital adequacy requirements,1.0,1.0,1.0,1.0,1.0,1.0
+consumer loan disclosure,1.0,0.9,0.9,1.0,1.0,0.96
+customer data privacy,1.0,1.0,1.0,1.0,1.0,1.0
+small business lending data collection,0.8,0.6,0.36,0.7,0.65,0.4
+MEAN,0.96,0.9,0.852,0.9400000000000001,0.93,0.8720000000000001

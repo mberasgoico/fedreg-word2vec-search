@@ -1,0 +1,8 @@
+# Only needed to re-run the notebook. search.py just needs numpy and pandas.
+pyspark==4.0.5
+numpy
+pandas
+matplotlib
+requests
+jupyter
+nbconvert
